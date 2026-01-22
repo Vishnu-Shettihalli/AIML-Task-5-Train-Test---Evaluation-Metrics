@@ -1,0 +1,45 @@
+Task 5 Report-
+
+Title: Train–Test Split and Model Evaluation using Heart Disease Dataset
+
+Objective:
+The goal of this task was to understand how machine learning models are trained and evaluated. Specifically, I worked on splitting data into training and testing sets, training a Logistic Regression model, and evaluating its performance using different evaluation metrics.
+
+Dataset Used:
+For this task, I used the Heart Disease Dataset, which contains medical information about patients such as age, cholesterol level, blood pressure, and heart rate.
+The target column indicates whether a patient has heart disease (1) or not (0).
+
+Approach and Methodology:
+First, I loaded the dataset using Pandas and explored its structure to understand the features and target variable.
+I then split the dataset into 80% training data and 20% testing data using train-test split to ensure fair evaluation.
+After splitting the data, I trained a Logistic Regression model on the training dataset. Once the model was trained, I made predictions on the unseen test data.
+
+To evaluate the model, I calculated:
+Accuracy
+Precision
+Recall
+Confusion Matrix
+I also modularized the code using a utility file to keep the notebook clean and organized. All evaluation results were saved to output files for future reference.
+
+Evaluation Results:
+The model produced the following results:
+Accuracy: 79.51%
+Precision: 75.63%
+Recall: 87.38%
+
+The confusion matrix showed that the number of false negatives was relatively low, which is important in medical problems.
+
+Results Interpretation:
+The model performed reasonably well overall. While the accuracy was good, the recall value was especially high, which means the model was able to identify most patients who actually have heart disease.
+
+Since this is a healthcare-related dataset, recall is more important than accuracy because missing a patient with heart disease can be dangerous. A few false positives are acceptable compared to false negatives in such cases.
+
+Through this task, I learned:
+1.Why train-test split is important in machine learning
+2.The difference between accuracy, precision, and recall
+3.How a confusion matrix helps in understanding model errors
+4.Why recall is critical in medical prediction problems
+5.How to structure an ML project using utility files and output folders
+
+Conclusion:
+This task helped me gain a clear understanding of model evaluation fundamentals. By working on this project, I improved both my technical skills and my ability to explain machine learning results in a practical and meaningful way.
